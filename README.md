@@ -12,7 +12,9 @@ Creative direction for **A Little Wonder**, the first chapter of the House of TH
 
 Open `index.html` in a browser to read it. Images are in `img/`.
 
-`film/` holds the first film, the 15-second hero cut with the logo end card. It comes as an MP4 (H.264) and a WebM (VP9), both 720p, with poster stills in JPEG and WebP.
+`film/` holds the film. `a-little-wonder-with-rings-720p` (26.6s) is the current cut: the dogs scene, two real rings, then the logo card. The first 18.8-second cut without rings (`a-little-wonder-hero-720p`) is kept too. Both come as MP4 (H.264) and WebM (VP9) at 720p, with poster stills.
+
+`rings/` holds 360° turntables of four rings (SBMR 46, SBWR 23, SBWR 22, SBWR 3), each in 22K gold, platinum and rose-gold colour, 1080×1080 and 20 seconds long, plus `colour-sheet.jpg`. They are recoloured from the original CAD renders; only the metal was changed.
 
 Brand decisions so far:
 
