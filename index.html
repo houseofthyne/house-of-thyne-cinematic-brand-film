@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Little Wonder creative direction</title>
+<meta name="claude:search" content="Creative direction and storyboard for an animated luxury brand film starring a Shih Tzu and a Pug in a snowy evergreen forest, guided by an ivory and orange butterfly to an illuminated house. Includes a reference-film analysis, character identity sheets, a ten-scene storyboard with generation prompts, a production plan and website delivery specs. Forest-green and ivory editorial layout, like a film treatment or pitch deck.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--g:#10382E;--o:#FD8150;--iv:#F4EEE1;
+--bg:light-dark(#F4EEE1,#0c2a23);--ink:light-dark(#1b2420,#ede6d6);--soft:light-dark(#55615b,#b7c2bb);--line:light-dark(#d9d0bd,#24493f);--panel:light-dark(#fbf8f1,#113a30)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.08;margin:0 0 .5em}
+h1{font-size:clamp(40px,6vw,64px)}h2{font-size:clamp(30px,4vw,44px)}h3{font-size:24px}
+p{margin:0 0 1em;max-width:70ch}
+.band{padding-block:clamp(32px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.dark{background:var(--g);color:var(--iv)}
+.dark p,.dark li{color:#dfe7e2}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero img{border-radius:4px;box-shadow:0 30px 60px -30px #0008}
+.lede{font-size:19px}
+.o{color:var(--o)}
+.status{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:8px}
+.status h3{font-size:21px;border-top:2px solid var(--o);padding-top:10px}
+.dark .status h3{border-color:var(--o)}
+ul{padding-left:1.1em;margin:0 0 1em}li{margin-bottom:.35em}
+nav.scroll{display:flex;gap:22px;white-space:nowrap;padding:14px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg);font-size:15px}
+nav a{color:var(--ink);text-decoration:none}nav a:hover{color:var(--o)}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:5}}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,48px)}
+.cap{font-size:14px;color:var(--soft);margin-top:8px}
+.dark .cap{color:#a9bcb3}
+.dog{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:24px;align-items:start;padding-block:22px;border-top:1px solid var(--line)}
+.dog img{border-radius:3px}
+.sw{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+.sw div{padding:70px 14px 12px;border-radius:3px;font-size:14px;line-height:1.35}
+.tl{display:flex;height:46px;border-radius:3px;overflow:hidden;margin:14px 0 6px}
+.tl span{display:flex;align-items:center;justify-content:center;font-size:13px;color:var(--iv);border-right:1px solid #0003}
+.scene{display:grid;grid-template-columns:minmax(0,130px) minmax(0,1fr);gap:24px;padding-block:24px;border-top:1px solid var(--line)}
+.scene .t{font-family:"Cormorant Garamond",serif;font-size:40px;line-height:1;color:var(--o)}
+.scene .t small{display:block;font-family:"DM Sans",sans-serif;font-size:14px;color:var(--soft);margin-top:6px}
+.meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 28px;font-size:15px;margin-top:6px}
+.meta b{font-weight:500}
+details{margin-top:12px;background:var(--panel);border:1px solid var(--line);border-radius:3px;padding:10px 14px}
+summary{cursor:pointer;font-weight:500;min-height:28px}
+pre{white-space:pre-wrap;font:14px/1.55 ui-monospace,Menlo,monospace;margin:10px 0 0;overflow-x:auto}
+button.cp{font:14px "DM Sans",sans-serif;background:var(--g);color:var(--iv);border:0;border-radius:3px;padding:10px 16px;min-height:44px;cursor:pointer;margin-top:10px}
+button.cp:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--o);outline-offset:2px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:500}
+.dark td,.dark th{border-color:#ffffff22}
+.flag{border-left:3px solid var(--o);padding:4px 0 4px 16px;margin:18px 0}
+.ask li{margin-bottom:.7em}
+@media(max-width:760px){.hero,.two,.status{grid-template-columns:minmax(0,1fr)}.dog,.scene{grid-template-columns:minmax(0,1fr)}.dog img{max-width:260px}.meta{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:500}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band dark">
+ <div class="in hero">
+  <div>
+   <p class="cap" style="margin-bottom:14px">House of THYNE · Phases 01 to 04 · for your approval, not final production</p>
+   <h1>A Little Wonder</h1>
+   <p class="lede">Two dogs who look nothing alike follow a butterfly through a winter pine forest. Each leaves a different trail in the snow, and both trails end at the same warm door. That is <em>Etched by you</em>, shown rather than said.</p>
+   <p>I've analysed the Cartier film, your dogs' photo, houseofthyne.com and its logo file, and written the narrative, a 10-scene storyboard, the cut-downs and a production plan. Two things block character sign-off: a proper photo reference set for the dogs and a vector logo. The official orange is now set at #FD8150, matching the logo. The tagline follows the logo: “Etched by you”.</p>
+  </div>
+  <figure style="margin:0"><img src="img/dogs.jpg" alt="The Shih Tzu with a cream topknot bow and the Pug with a green velvet bow tie, lying side by side on a sofa" width="1400" height="933"><figcaption class="cap">The only dog reference received: one image with both dogs, front view, lying down.</figcaption></figure>
+ </div>
+</header>
+
+<nav class="scroll" aria-label="Sections">
+ <a href="#status">Status</a><a href="#cartier">Cartier analysis</a><a href="#dogs">The dogs</a><a href="#universe">Universe and palette</a><a href="#story">Narrative</a><a href="#board">Storyboard</a><a href="#cuts">Cut-downs</a><a href="#production">Production plan</a><a href="#web">Website and export</a><a href="#approve">Your decisions</a>
+</nav>
+
+<section class="band" id="status">
+ <div class="in">
+  <h2>What I worked from and what is missing</h2>
+  <div class="status">
+   <div><h3>Received and analysed</h3><ul>
+    <li>The Cartier Christmas film: a 60-second cut at 1280×720 and 25 fps, re-encoded through WhatsApp. I sampled it frame by frame and measured where the shots change.</li>
+    <li>One image of both dogs together.</li>
+    <li>The written brief.</li>
+    <li>houseofthyne.com. I rendered it at six widths from 390 to 1920 px, measured the hero, read the stylesheets and the story page, and downloaded the logo file it serves.</li></ul></div>
+   <div><h3>Not received</h3><ul>
+    <li>A production-grade logo. The site serves it as a 600×222 px WebP, which works for checking geometry and colour but is too small for a 4K reveal. I need the vector.</li>
+    <li>The separate dog photos. The brief mentions two of the Shih Tzu and one of the Pug, but only the combined image arrived.</li>
+    <li>The rejected THYNE video. I can't assess it beyond your written notes.</li></ul></div>
+   <div><h3>Limits</h3><ul>
+    <li>Audio. I can't listen to the soundtrack, so the sound notes are proposals, not analysis.</li>
+    <li>Photoreal rendering. I can't render 3D or generate video in this session. The production route is set out <a href="#production">below</a>.</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<section class="band dark" id="cartier">
+ <div class="in">
+  <h2>What Cartier gets right: the emblem walks, and the product never appears</h2>
+  <div class="two">
+   <div>
+    <img src="img/cartier_1.jpg" alt="Contact sheet of the Cartier film, first half: Paris rooftops, boutique facade, cubs on snowy roofs, close-up of a cub" width="1440" height="608">
+    <img src="img/cartier_2.jpg" alt="Contact sheet of the Cartier film, second half: New York and London rooftops, a child asleep on a sofa, the closing logo over Place Vendôme" width="1440" height="608" style="margin-top:10px">
+    <p class="cap">One frame every 2.5 seconds. Reference only: Cartier footage, not for distribution.</p>
+   </div>
+   <div>
+    <p><b>Structure.</b> The film is a circle. It opens over Paris rooftops with “Cartier presents”, follows the cubs across Paris, New York and London, and ends where it began: a wide shot of Place Vendôme with the logo. The brand's home is both the departure and the arrival.</p>
+    <p><b>No jewellery appears in any of the 24 frames I sampled.</b> The brand is carried by its emblem made flesh (the panther), its signature colour (red awnings and baubles, white boxes with red ribbon) and its own architecture. This is the most important lesson for THYNE: luxury is signalled by world and restraint, not by product shots.</p>
+    <p><b>Pacing.</b> I counted about 37 shot changes in 60 seconds, so the average shot lasts roughly 1.6 seconds. That rhythm is brisk and playful, with many cubs and lots of chase. Calm comes from the light, not the edit.</p>
+    <p><b>Camera and light.</b> The camera often sits at cub height on the snow, with foreground snowflakes adding depth. One close-up holds the cub's face in a round chimney opening. The night is blue-black, lit by warm practical lamps and windows. Contrast is deep, and the snow stays white without blowing out.</p>
+    <p><b>Humans are small.</b> A doorman at a window, a couple on a street and a sleeping child stand in for the audience's wonder. The cubs are always the subject.</p>
+    <p><b>Logo.</b> It appears twice: once as an opening card and once with the line “wishes you a magical festive season”, then held over the final wide shot.</p>
+   </div>
+  </div>
+  <div class="two" style="margin-top:28px">
+   <div class="flag"><h3>What we take</h3><p>The emblem as a living character. A circular, home-to-home structure. A low camera at the animals' eye level. Practical warm light against a cool exterior. Zero product, with the brand carried by colour, architecture and packaging. Two logo moments at most.</p></div>
+   <div class="flag"><h3>What we deliberately avoid</h3><p>Rooftops and cities, a litter of identical cubs, red, a glowing trunk that releases the characters, clock faces, a sleeping child with a plush toy, and the chase-heavy 1.6-second rhythm. THYNE holds its shots longer, about 3 to 4 seconds on average, for quiet confidence.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="dogs">
+ <div class="in">
+  <h2>The dogs: what the photo locks in, and what it can't tell us</h2>
+  <div class="flag"><p><b>Please confirm this is an unedited photograph.</b> The image is evenly sharp, the fur is very uniform, and the props look staged: a satin bow with orange piping, and a velvet bow tie with a gold medallion. These are typical of AI-generated or heavily retouched images. If it was generated or enhanced, it can't serve as the identity reference, because any likeness would be of the generated dogs, not yours. Either way, one front view of two lying dogs isn't enough for a character model.</p></div>
+
+  <div class="dog">
+   <img src="img/shihtzu.jpg" alt="Close-up of the Shih Tzu's face" width="520" height="520">
+   <div><h3>The Shih Tzu</h3>
+    <p>Identity markers visible in the photo, to keep in every frame:</p>
+    <ul>
+     <li><b>Asymmetric face.</b> A white blaze runs from the nose up into the topknot. Viewer's left, the face is mostly white around the eye. Viewer's right, a golden-caramel patch surrounds the eye. Keep this left/right difference; it's the fastest way to tell her from a generic Shih Tzu.</li>
+     <li><b>Ears.</b> Golden-caramel near the head, darkening to deep brown or near-black at the lower fringes.</li>
+     <li><b>Muzzle.</b> A white beard, with a faint grey-brown shadow at the mouth corners and below the nose. The nose is black.</li>
+     <li><b>Eyes.</b> Large, round and very dark brown, with a slight upward gaze.</li>
+     <li><b>Topknot.</b> Gathered high, caramel with lighter tips, and fanning out above the bow.</li>
+     <li><b>Coat.</b> Long, mostly white on the chest, forelegs and flanks, blending to cream and gold along the back. The forelegs are heavily feathered.</li>
+    </ul>
+    <p class="cap">The photo doesn't show: side, rear or three-quarter views, standing height, tail carriage and colour, leg length under the coat, paw-pad colour, or how she moves. The pronoun is a placeholder; tell me her name and sex.</p>
+   </div>
+  </div>
+
+  <div class="dog">
+   <img src="img/pug.jpg" alt="Close-up of the Pug's face" width="520" height="520">
+   <div><h3>The Pug</h3>
+    <p>Identity markers visible in the photo:</p>
+    <ul>
+     <li><b>Colour.</b> An apricot-fawn coat with a black mask over the muzzle and around both eyes. The mask edge is soft, not sharp.</li>
+     <li><b>Grizzled muzzle.</b> Lighter, greyish hairs through the black on the muzzle and chin. These may be age-related. Keep them, and don't make him a puppy.</li>
+     <li><b>Forehead.</b> A dark vertical line up the centre of the brow, a deep wrinkle over the nose, and moderate forehead folds that shouldn't be exaggerated.</li>
+     <li><b>Ears.</b> Black and folded. The viewer's-right ear folds forward more noticeably than the left.</li>
+     <li><b>Eyes.</b> Large, round and dark, with a thin rim of white visible at the lower edge.</li>
+     <li><b>Build.</b> Square and heavy-chested, with a short dense coat.</li>
+    </ul>
+    <p class="cap">The photo doesn't show: tail curl (single or double), body length, the coat on his back, standing posture, or gait. The medallion on his bow tie matches the THYNE emblem from the logo: a gold ring with four orange teardrops. That suggests the image was composed for the brand rather than taken as a snapshot, which is another reason to confirm it's unedited.</p>
+   </div>
+  </div>
+
+  <h3 style="margin-top:28px">Reference set needed before I can draft character sheets</h3>
+  <div class="scroll"><table class="stack">
+   <thead><tr><th>For each dog</th><th>What to capture</th><th>Why</th></tr></thead>
+   <tbody>
+    <tr><td>20 to 40 unedited photos</td><td>Front, both sides, three-quarter, rear and top views, standing, sitting and lying, in daylight with no filters, bows or props</td><td>Model and identity training, coat markings</td></tr>
+    <tr><td>Close-ups</td><td>Eyes, nose, ears (inside and out), paws and pads, tail, and the marking edges</td><td>Texture and shading detail</td></tr>
+    <tr><td>Phone video, 4K if possible, side-on</td><td>Walking, trotting, sitting down, lying down, shaking off, head tilt, sniffing, looking up</td><td>Gait and personality: the real dogs' movement, not breed defaults</td></tr>
+    <tr><td>Optional</td><td>The two dogs interacting naturally</td><td>The relationship is our story</td></tr>
+   </tbody>
+  </table></div>
+  <p class="cap">Please don't take the Pug out in snow or cold for these shots. Brachycephalic breeds struggle in the cold. Indoor or mild-weather footage is all we need; the snow is CG.</p>
+
+  <p style="margin-top:18px"><b>Proposed personalities, as creative choices rather than claims about your dogs.</b> The Shih Tzu is the one who notices: curious, light-footed and quick to move. The Pug is the one who decides: observant, steady and unhurried. At the one hard moment in the film, he goes first. The contrast in their trails comes straight from this: hers wanders and dances, his runs straight and deep.</p>
+ </div>
+</section>
+
+<section class="band dark" id="universe">
+ <div class="in">
+  <h2>The permanent THYNE universe</h2>
+  <div class="two">
+   <div>
+    <div style="background:#F7F3EA;padding:18px;border-radius:3px;margin-bottom:22px"><img src="img/logo.webp" alt="House of THYNE logo: a circular emblem with four orange teardrop petals beside the House of THYNE wordmark and the line Etched by you" width="600" height="222"></div><p class="cap" style="margin-top:-12px">The logo as served by the site (600×222). Its emblem’s four orange teardrops are the source of the butterfly marking.</p>
+    <h3>The THYNE butterfly</h3>
+    <p>Ivory-white wings with fine charcoal veins and soft translucency at the margins. Each forewing carries one restrained orange mark: a slim teardrop near the tip, drawn from the four orange teardrop petals in the THYNE emblem. The emblem is quoted, never copied. The hindwing has a hairline orange edge. The body and proportions are modelled on the real <em>Pieridae</em> family, the whites and orange-tips, so the anatomy and flight are believable. The tip marking is our own, so the silhouette reads as THYNE rather than as a real species. Its flight is fluttering and slightly erratic, never a smooth glide. At rest the wings stay closed, and they open slowly to reveal the orange.</p>
+    <p>Other butterflies in the clearing vary in size and marking density, but the signature one has a mark no other butterfly shares. That's how a viewer tracks it from shot to shot.</p>
+    <h3 style="margin-top:22px">The white poppy</h3>
+    <p>Modelled on the Iceland poppy (<em>Papaver nudicaule</em>), a real subarctic species, so a poppy blooming at the snow line is poetic but not absurd. It has four crêpe-thin ivory petals with crumpled edges and visible veins, and backlight shines through them. The orange detail is the dusting of pollen on the ring of stamens, not painted petals. We show every stage, from a hairy bud bowed on its stem to a half-open cup to a fully open flower. No two are identical.</p>
+   </div>
+   <div>
+    <h3>The forest and the house</h3>
+    <p>The forest is tall spruce and pine with real bark and needle detail, fresh snow loading the branches, and mist in the far layers. It's lit at blue hour, not midnight. The light is cool sky with one warm source deep in the forest: the house.</p>
+    <p>The house is a fictional contemporary pavilion of honed pale limestone, with vertical fins of deep forest-green glazed ceramic and a single large round window. The window is round, divided by a cross mullion around a small central ring. It echoes the emblem's circle-and-cross structure without reproducing it. Inside are warm ivory plaster walls, oak, a hearth, a living (not artificial) tree, and a craftsperson's bench glimpsed in the background. It isn't a shop and it doesn't imply a real flagship.</p>
+    <h3 style="margin-top:22px">Palette</h3>
+    <div class="sw">
+     <div style="background:#10382E;color:#F4EEE1;outline:1px solid #ffffff44">Forest Green<br>#10382E<br>matches the logo (about #0C352A to #10382C)</div>
+          <div style="background:#FD8150;color:#1b1b1b">THYNE Orange<br>#FD8150<br>official, matches the logo and site</div>
+     <div style="background:#F7F3EA;color:#10382E">Ivory, site background<br>#F7F3EA</div>
+     <div style="background:#EFE7D6;color:#10382E">Buttercream, site panels<br>#EFE7D6</div>
+     <div style="background:#2a2d2c;color:#eee">Deep charcoal<br>shadows and veins</div>
+    </div>
+    <p class="cap" style="margin-top:10px"><b>Orange decided: #FD8150.</b> It matches the logo file and the website. #FF7029 from the brief is retired. The site also uses greens #0B4A35 and #06301F, and a gold #E2C487, as supporting tones.<br><br>Grade rule: the warm interior light is a soft tungsten champagne, clearly yellower than #FD8150, so the brand orange appears only on the butterfly, the poppy's stamens and the ribbon. The test: if more than about 3% of a frame is orange, cut back.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="story">
+ <div class="in">
+  <h2>Two trails, one door</h2>
+  <div class="two">
+   <div>
+    <p>This builds on your concept, with one device added to carry the brand line. <b>The dogs' paw prints are the etching.</b> The Shih Tzu's trail is light, looping and scattered. The Pug's is deep, straight and evenly spaced. When a great pine trunk splits their paths, we watch two different ways of moving through the same world. On the far side the trails meet, and from then on they run side by side, still different.</p>
+    <p>The film ends on a high, slow aerial shot. The two distinct trails cross the snowy clearing and meet at the lit door. The image dissolves to Forest Green, the logo appears, and the line reads: <b>Etched by you</b>, exactly as set in the logo. No explanatory copy is needed. The audience has already seen that each of them left their own mark.</p>
+   </div>
+   <div>
+    <p><b>Emotional arc:</b> stillness, curiosity, companionship, a small doubt, then shared courage, wonder and belonging.</p>
+    <p><b>The one moment of tension,</b> small and gentle: a frozen stream crosses the path. The adventurous Shih Tzu hesitates on the bank. The cautious Pug, who has followed all along, steps out onto the ice first, tests it and looks back. She follows. The quieter one turns out to be the brave one, so beauty, and courage, take more than one form.</p>
+    <p><b>Humour, once:</b> a branch above the Pug sheds its load of snow onto his head. He shakes it off with full-body pug dignity. This is our version of Cartier's playfulness, kept to a single beat.</p>
+    <p><b>Circular structure:</b> the film opens on the distant warm window seen through the trees, and closes on the view looking out through the same window.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="board" style="padding-top:0">
+ <div class="in">
+  <h2>Storyboard: master film, about 60 seconds</h2>
+  <div class="tl" id="tl" aria-hidden="true"></div>
+  <p class="cap">Each block is a scene, sized by its length. The average shot is about 3.2 seconds, against Cartier's 1.6.</p>
+  <div id="scenes"></div>
+  <details style="margin-top:24px"><summary>Global prompt rules: add to every generation</summary>
+<pre id="neg">STYLE: photorealistic cinematic luxury brand film, shot on large-format digital cinema camera, anamorphic-free spherical lenses 35–100mm, natural depth of field, subtle film grain, physically based lighting, true-to-life animal anatomy and fur, restrained colour grade (deep forest green shadows #10382E, ivory highlights, cool blue-hour sky, warm champagne practicals), THYNE Orange #FD8150 only on the butterfly wing marks, poppy pollen and ribbon.
+CHARACTER LOCK — SHIH TZU: [attach identity references] adult Shih Tzu, white blaze nose-to-topknot, viewer-left eye white surround, viewer-right eye golden-caramel patch, golden ears darkening to near-black fringes, white beard with faint grey-brown shading at mouth, black nose, very dark round eyes, high caramel topknot with lighter tips tied with cream satin bow with thin orange piping, long white-to-cream coat, feathered forelegs.
+CHARACTER LOCK — PUG: [attach identity references] adult fawn-apricot pug, black mask with greyish grizzled hairs on muzzle and chin, dark vertical brow line, moderate forehead folds, black folded ears (viewer-right folds forward more), dark round eyes, square heavy chest, short dense coat, forest-green velvet bow tie with thin orange piping.
+NEGATIVE: cartoon, Pixar style, anime, human expressions, smiling dog, talking, oversized head, puppy proportions, extra legs, sliding feet, morphing markings, colour shift in coat, plastic fur, glowing butterfly, fairy dust, neon, sparkles, glitter, lens flares, floating jewellery, rings, gemstones, Santa, red-and-green, text, watermark, logo, cityscape, rooftops, panther, leopard, cat.</pre>
+<button class="cp" data-copy="neg">Copy prompt rules</button>
+  </details>
+ </div>
+</section>
+
+<section class="band dark" id="cuts">
+ <div class="in">
+  <h2>Cut-downs: each one designed, not cropped</h2>
+  <div class="scroll"><table class="stack">
+   <thead><tr><th>Deliverable</th><th>Length</th><th>Built from</th><th>Composition</th></tr></thead>
+   <tbody>
+    <tr><td>Master film</td><td>about 60 s</td><td>Scenes 1 to 10</td><td>1.74:1, so one master covers every desktop hero crop. Rendered at 3840 px wide.</td></tr>
+    <tr><td>Website film band</td><td>18 s</td><td>Scenes 2, 3, 4, 7 and 10 (short logo)</td><td>Full-width band above the founder’s note. Reads fully with the sound off.</td></tr>
+    <tr><td>Seamless loop</td><td>10 s</td><td>A new locked-off shot: both dogs resting by the round window, snow falling outside, the butterfly on a poppy slowly opening and closing its wings</td><td>The first hero slide. No cut and no logo, because the header already carries the logo. The first and last frames match: wings closed, breathing at the same phase, snowfall generated as a continuous loop. The action stays inside the desktop safe area below.</td></tr>
+    <tr><td>Mobile</td><td>about 15 s</td><td>A separate vertical composition</td><td>4:5, which matches the site’s measured mobile and tablet hero. A native composition, not a crop.</td></tr>
+    <tr><td>Poster image</td><td>Still</td><td>Scene 9, both dogs by the tree</td><td>Also the reduced-motion fallback. WebP, with JPEG as backup.</td></tr>
+    <tr><td>Social</td><td>6 to 15 s</td><td>Scene 4 (the snowfall humour), scene 6 (the butterfly on the Pug) and the aerial of the trails</td><td>Vertical versions rendered natively, not cropped.</td></tr>
+   </tbody>
+  </table></div>
+ </div>
+</section>
+
+<section class="band" id="production">
+ <div class="in">
+  <h2>Production plan: a hybrid route, with a paid proof of concept before full spend</h2>
+  <p><b>Plainly:</b> I can't produce this film myself in this session. The page sets out the creative direction, the storyboard, the prompts and the specifications. Rendering needs a studio or a specialist operator using the tools below. Here are the three routes I see.</p>
+  <div class="scroll"><table class="stack">
+   <thead><tr><th>Route</th><th>Likeness to your dogs</th><th>Consistency</th><th>Cost and time</th><th>Verdict</th></tr></thead>
+   <tbody>
+    <tr><td>A. Full CG: Houdini or Blender groom, Maya rig, Unreal or Karma render</td><td>High, if sculpted from the full reference set</td><td>Highest. One model is used everywhere and can be reused for years.</td><td>Highest. Typically a studio project measured in months.</td><td>The best long-term asset. The dogs become reusable digital characters for every future campaign.</td></tr>
+    <tr><td>B. AI-video hybrid: identity models trained on your photos, then image keyframes, then reference-guided video models, then compositing in Nuke or After Effects</td><td>Medium to high, depending on the reference set</td><td>The weak point. Markings and gait drift between shots.</td><td>Lowest and fastest</td><td>Good for the proof of concept and the loop. Risky as the whole master, because that drift is what made the last video look stitched together.</td></tr>
+    <tr><td>C. Live-action dogs plus CG world: film your real dogs indoors on a set or green screen with motivated lighting, then add CG snow, forest, butterflies and poppies</td><td>Perfect: they are your dogs</td><td>High for the dogs</td><td>Medium. Needs a trainer, patience and plate-matching skill.</td><td>Most authentic for the close-ups. Directing exact actions takes time.</td></tr>
+   </tbody>
+  </table></div>
+  <p style="margin-top:16px"><b>My recommendation:</b> build the world (forest, house, butterfly, poppy, snow) in CG once, as a permanent THYNE asset library. Shoot the dogs' close-ups and emotional beats as live action (route C), and use full-CG doubles only for the wide and aerial shots. Use route B only to prove the look quickly. Video models change month to month, so the operator should check which current tools take image references and keep identity best.</p>
+
+  <h3 style="margin-top:28px">Proof of concept: 12 seconds, before any full spend</h3>
+  <ul>
+   <li><b>Shot 1:</b> the scene 2 macro of the poppy and butterfly, to test petal translucency, wing veins and the orange calibration.</li>
+   <li><b>Shot 2:</b> the scene 3 Shih Tzu close-up with the head tilt, to test likeness, the facial asymmetry, long fur in the wind and snowflakes catching on her.</li>
+   <li><b>Shot 3:</b> the scene 5 low tracking shot of both dogs walking, to test gait, paw contact, print depth, their difference in weight and the forest atmosphere.</li>
+  </ul>
+  <p>Pass criteria: you recognise your own dogs without being told, no marking changes across the 12 seconds, nothing slides or floats, and the orange stays under the 3% rule. We go to full production only after your approval.</p>
+
+  <h3 style="margin-top:28px">Jewellery and packaging</h3>
+  <p><b>The Christmas film carries no jewellery.</b> One useful discovery: your site’s AI Stylist says it is built from “THYNE’s own design files”, so real CAD exists. Those files are the only acceptable source for any rendered jewellery. Your catalogue also includes <b>Pawprint Studs</b> (₹1,299), a natural partner to the paw-print trails. A short follow-up social film could end on the real studs, rendered from their CAD or photographed. That needs your approval. Cartier shows none, and neither does the strongest version of this film. When a collection film follows, shoot the real pieces for real, on a motion-control macro rig, and composite them into the CG house. This avoids a rendered imitation of 925 silver and plated finishes. Your story page describes the stones as coloured CZ, so the film never presents them as diamonds. Packaging (green boxes, ivory type, orange ribbon) appears only as a concept until you supply the real packaging or approve a design. If your real packaging differs, I'll redraw the scene to match.</p>
+  <h3 style="margin-top:22px">Sound (proposed)</h3>
+  <p>The score is solo felt piano with a small string section and no bells. The cue begins as a single sustained note under the wind. The piano enters as the butterfly opens its wings, the strings swell only at the house reveal, and the music resolves on the logo. Effects stay close and real: the crunch of snow under four different paws, the Pug's breathing, the snow falling off the branch, and the house's hush and the hearth inside. There are no animal vocal effects apart from one soft exhale from the Pug. Everything must be commissioned or licensed.</p>
+ </div>
+</section>
+
+<section class="band dark" id="web">
+ <div class="in">
+  <h2>Website: put the loop in the hero frame and the film beside the founder’s note</h2>
+  <div class="two">
+   <div>
+    <img src="img/site_desktop.jpg" alt="houseofthyne.com homepage at 1440 px: green hero with the headline Made to be gifted on the left and a model photo on the right" width="1200" height="750">
+    <p class="cap">Live homepage at 1440×900, captured today.</p>
+   </div>
+   <div>
+    <p><b>What the site is.</b> It’s a custom Next.js build, not Shopify. The display font is Cormorant Garamond and the body font is DM Sans. The order on the page is: a scrolling ticker, the header with its logo, the hero, trust badges (925 silver, 6-month warranty, lifetime re-plating, 7-day returns), a ticker of the collection names, shop by category, new in, collections, the ring edit, THYNE Men, stone shapes, the VineBloom 360° viewer, the AI Stylist, gifting, reviews, the founder’s note (headed “Etched by you.”), services and the footer. There is no video on the homepage today.</p>
+    <p><b>How the hero works.</b> It’s a 3-slide carousel of model photos with a sales headline and two buttons. On desktop (1024 px and wider) it is always 640 px tall. The text sits on the left, and the image panel fills the right 58% of the width using <code>object-fit: cover</code>. Below 1024 px the image stacks full width at 4:5, with the text underneath. I checked 820 px (stacked) and 1024 px (split); the exact breakpoint lies between them.</p>
+    <p><b>Recommendation.</b> Make the 10-second loop the first hero slide, in the right-hand panel. Keep the existing headline and buttons, so product discovery isn’t touched. Add a full-width “A Little Wonder” film band directly above the founder’s note, which already says “Etched by you.” and carries the philosophy. The 18-second cut autoplays muted when it scrolls into view, and a play button opens the full 60-second film with sound.</p>
+   </div>
+  </div>
+
+  <h3 style="margin-top:28px">Desktop safe areas: one 1.74:1 master frame, cropped by the browser</h3>
+  <div id="safe" style="position:relative;aspect-ratio:1.74;max-width:820px;background:#0b4a35;border:1px solid #ffffff55;margin-top:10px">
+   <div style="position:absolute;inset:0 12.5%;border:1px dashed #EFE7D6aa"></div>
+   <div style="position:absolute;inset:0 16.7%;border:1px dashed #EFE7D6aa"></div>
+   <div style="position:absolute;inset:12.5% 23.4%;background:#FD815033;border:2px solid #FD8150"></div>
+   <span style="position:absolute;left:8px;top:6px;font-size:13px">1920 px wide: the full frame is visible</span>
+   <span style="position:absolute;left:13.5%;bottom:6px;font-size:13px">1440: 75% of the width</span>
+   <span style="position:absolute;right:17.5%;top:6px;font-size:13px">1280: 67%</span>
+   <span style="position:absolute;left:24.5%;top:14%;right:24.5%;font-size:13px;color:#FFD9C7">1024 px (53% of the width) and 2560 px (75% of the height): keep both dogs and the butterfly inside this box</span>
+  </div>
+  <p class="cap">Measured hero image panels: 594×640 at 1024, 742×640 at 1280, 835×640 at 1440 and 1114×640 at 1920. The browser crops from the centre. Don’t place anything important in the right fifth of the frame on slides where the site shows its circular zoom inset; leave the inset off the video slide.</p>
+
+  <h3 style="margin-top:28px">Export specs</h3>
+  <div class="scroll"><table class="stack">
+   <thead><tr><th>File</th><th>Dimensions</th><th>Format</th><th>Budget (recommended)</th><th>Notes</th></tr></thead>
+   <tbody>
+    <tr><td>Master</td><td>3840×2208 (1.74:1), with 16:9 and 2.39:1 extractions</td><td>ProRes 4444 or EXR, plus an H.264 review copy</td><td>Not served on the site</td><td>Archive and source for all campaigns</td></tr>
+    <tr><td>Hero loop, desktop, 10 s</td><td>1920×1104</td><td>WebM (AV1, with VP9 fallback) and MP4 (H.264), 24 fps, no audio track</td><td>About 2.5 MB WebM, 4 MB MP4</td><td>Muted autoplay, loop, playsinline. Preload the poster only and start the video after the page has loaded. Pause it when out of view or when the carousel moves on.</td></tr>
+    <tr><td>Hero loop, mobile, 10 s</td><td>1080×1350 (4:5), its own composition</td><td>WebM and MP4</td><td>About 1.5 MB</td><td>Selected below 1024 px. The two dogs sit side by side, which fits 4:5 naturally.</td></tr>
+    <tr><td>Film band, 18 s</td><td>1920×1080 desktop, 1080×1350 mobile</td><td>WebM and MP4</td><td>About 5 MB and 3 MB</td><td>Loaded only when near the viewport, with a pause button</td></tr>
+    <tr><td>Full film with sound, 60 s</td><td>1920×1080</td><td>MP4, or adaptive HLS if you add a video host</td><td>Streamed when played</td><td>Opens from the film band and is never autoloaded. Add captions for sound descriptions.</td></tr>
+    <tr><td>Posters</td><td>Same sizes as the videos</td><td>WebP, with JPEG fallback</td><td>About 150 KB</td><td>Set width and height to avoid layout shift. Also shown when prefers-reduced-motion is on.</td></tr>
+   </tbody>
+  </table></div>
+  <p class="cap" style="margin-top:12px">The budgets are my recommendations for keeping Largest Contentful Paint on the poster image, not the video. They aren’t measurements of your hosting.</p>
+ </div>
+</section>
+
+<section class="band" id="approve">
+ <div class="in">
+  <h2>Your decisions and what to send</h2>
+  <div class="two">
+   <div>
+    <h3>Send</h3>
+    <ol class="ask">
+     <li>The logo as a vector file (SVG, AI or PDF). The 600 px web file can’t be used for the reveal.</li>
+     <li>Confirmation of whether the dogs' image is an unedited photo, and the reference set described in the dogs section.</li>
+     <li>Both dogs' names and sexes, so the characters are named correctly.</li>
+     <li>The rejected video, so I can list exactly what failed.</li>
+     <li>Real packaging photos, if they exist.</li>
+     <li>Whether your developers can add a video slide to the hero carousel and a lazy-loaded film band. Both are small changes to the Next.js site.</li>
+    </ol>
+   </div>
+   <div>
+    <h3>Approve or change</h3>
+    <ol class="ask">
+     <li><b>Orange: decided.</b> #FD8150, from the logo and website.</li>
+     <li><b>Tagline: decided.</b> “Etched by you”, matching the logo: lowercase “you” and no full stop. The end card uses the logo file as it is.</li>
+     <li>The “Two trails, one door” narrative, including the frozen-stream moment where the Pug leads.</li>
+     <li>The proposed personalities: she notices, he decides.</li>
+     <li>The signature bows (her cream satin bow and his green velvet bow tie, both with orange piping) as the dogs' permanent accessories.</li>
+     <li>No jewellery in the Christmas film.</li>
+     <li>Production route: CG world, live-action dogs and a 12-second proof of concept first.</li>
+     <li>The butterfly's single teardrop marking and the Iceland poppy's orange stamens as permanent motifs.</li>
+    </ol>
+   </div>
+  </div>
+ </div>
+</section>
+
+<footer class="band dark" style="text-align:center">
+ <p style="margin:0 auto;font-family:'Cormorant Garamond',serif;font-size:28px">House of THYNE</p>
+ <p style="margin:4px auto 0;color:#FD8150">Etched by you</p>
+ <p class="cap" style="margin:14px auto 0">Typeset in Cormorant Garamond and DM Sans, the website’s own typefaces.</p>
+</footer>
+
+<script>
+{
+const S=[
+{n:1,d:6,c:'#16443a',title:'The world awakens',vis:'Blue-hour pine forest, snow falling. A slow forward dolly between two great trunks. Deep in the trees, one warm round window glows out of focus.',move:'No characters. Branches stir and a little snow sifts down.',cam:'Wide, 35 mm, slow dolly forward through foreground branches',light:'Cool sky ambient, one warm practical far off, mist in the far layers',emo:'Scale, mystery, invitation',sym:'Evergreen forest; the house as a distant promise',snd:'Wind, then a single sustained note',cont:'This window must match the scene 7 house exactly',assets:'Forest set, house exterior (distant)',tr:'The camera drifts down toward the snow line',p:'Wide cinematic blue-hour shot inside a majestic snow-laden spruce and pine forest, slow dolly forward between two massive textured trunks, gentle snowfall, layered mist, a single warm round window glowing far away out of focus between the trees, deep forest green shadows, quiet and grand.'},
+{n:2,d:5,c:'#1c5244',title:'A little discovery',vis:'Macro: a half-open white Iceland poppy bowed above fresh snow. The ivory butterfly rests with wings closed, then slowly opens them to reveal the orange teardrops.',move:'Petals tremble. The butterfly flexes its wings twice.',cam:'Macro 100 mm, rack focus from the snow crystals to the butterfly',light:'Cool backlight shining through the petals and wings',emo:'Delicacy, a first breath',sym:'Poppy and butterfly: individuality and transformation',snd:'The piano enters on the wing opening',cont:'Butterfly marks: exactly one teardrop per forewing',assets:'Poppy model, butterfly model',tr:'The butterfly lifts toward the camera, and a soft shadow crosses the lens',p:'Extreme macro photograph of a half-open white Iceland poppy with crumpled translucent ivory petals and pollen-dusted stamens tinged THYNE Orange #FD8150, standing in fresh snow; an ivory-white butterfly with fine charcoal veins and a single slim THYNE Orange (#FD8150) teardrop near each forewing tip slowly opens its wings; backlit, shallow depth of field, rack focus from snow crystals to butterfly.'},
+{n:3,d:6,c:'#225e4e',title:'The curious Shih Tzu',vis:'At her eye level, the Shih Tzu pushes her face through a low pine bough and sees the butterfly. Head tilt, ears lift, a snowflake lands on her topknot. The butterfly takes off and she rises to follow.',move:'Natural tilt, blink, two careful steps, the long coat swaying',cam:'Low, 85 mm, slow push-in to a close-up, then a slight follow',light:'Soft key from the sky, a warm rim from the far window',emo:'Curiosity',sym:'She notices',snd:'Snow crunching, a soft sniff',cont:'Facial asymmetry, the topknot bow',assets:'Shih Tzu character, close-up hero shot',tr:'Match-cut on her looking up to the butterfly drifting',p:'Photorealistic close-up at dog eye level: [Shih Tzu character lock] pushing her face through a low snowy pine bough, noticing a small ivory butterfly, natural head tilt, ears lifting, a snowflake settling on her topknot, real long fur moving softly, 85mm lens, shallow depth of field.'},
+{n:4,d:6,c:'#296a58',title:'The companion arrives',vis:'The Pug sits beneath a heavy branch, watching her. The branch drops its snow onto his head and he shakes it off with dignity. They exchange a glance, then he trots after her.',move:'Full-body shake, ears flapping, a sturdy trot with weight in the chest',cam:'Medium wide, locked off, then a short lateral track as he leaves',light:'Cool, with a warm edge on the fawn coat',emo:'Warmth, gentle humour, companionship',sym:'He decides',snd:'The snow thump, the shake, his breathing',cont:'Brow line, the forward fold of the right ear',assets:'Pug character, snow simulation',tr:'Cut on movement to a low tracking shot',p:'Photorealistic medium shot: [Pug character lock] sitting beneath a heavy snow-laden pine branch in a blue-hour forest; the branch releases its snow onto his head; he does a natural full-body shake, ears flapping, then looks toward a Shih Tzu off-frame and trots after her with sturdy weight; locked-off camera, realistic snow physics.'},
+{n:5,d:10,c:'#31765f',title:'Two trails',vis:'Both dogs follow the butterfly. A low tracking shot shows paws in snow. A great trunk splits their paths: she loops lightly and he goes straight and deep. An overhead shot shows two different trails rejoining.',move:'She bounds and pauses, he moves at a steady pace. Real paw contact and print depth.',cam:'Ground-level track (24 mm), then a high overhead (crane or drone feel)',light:'Light shafts between the trunks, mist',emo:'Shared adventure, difference shown',sym:'Etched by you: each leaves their own mark',snd:'Two distinct paw rhythms',cont:'Print shapes stay consistent per dog',assets:'Both characters, snow-print simulation',tr:'The butterfly leads on to a frozen stream',p:'Ground-level tracking shot following a Shih Tzu and a Pug through a snowy pine forest after a small ivory butterfly; the Shih Tzu moves lightly in loops leaving scattered shallow prints, the Pug walks straight leaving deep evenly spaced prints; their paths divide around a huge trunk; then high overhead view of two distinct trails rejoining.'},
+{n:6,d:7,c:'#3a8268',title:'The frozen stream',vis:'A narrow frozen stream. She hesitates on the bank and steps back. He walks out, tests the ice, crosses and looks back. She follows. On the far side is a clearing of white poppies at every stage of bloom, and butterflies. One lands on the Pug\'s brow; she watches.',move:'A cautious paw test, a glance back, her small leap',cam:'Medium at ice level, then reverse shots on each dog',light:'Ice reflecting the sky, poppies backlit',emo:'A small doubt, courage, then wonder',sym:'Beauty and courage take more than one form; every poppy and butterfly differs',snd:'Ice creak, held silence, piano resumes',cont:'Signature butterfly distinct from the others',assets:'Ice, poppy field, several butterfly variants',tr:'The signature butterfly rises toward lanterns between the trees',p:'Photorealistic: on the bank of a narrow frozen forest stream a Shih Tzu hesitates; a Pug steps carefully onto the ice, tests it with one paw, crosses and looks back; then a snowy clearing of white Iceland poppies at varied bloom stages with several ivory butterflies of slightly different markings; one butterfly lands on the Pug\'s wrinkled brow.'},
+{n:7,d:6,c:'#448e72',title:'The house reveals itself',vis:'A path of low, soft lanterns. The trees part and the camera cranes up to reveal the pavilion: pale limestone, forest-green ceramic fins, the great round window warm with light. The dogs stand small in the foreground, looking up.',move:'The dogs stop, then walk on together. Snow falls gently.',cam:'Crane up from behind the dogs, 35 mm',light:'Exterior blue, interior warm champagne glow on the snow',emo:'Awe, arrival',sym:'The house: a fictional home of the brand',snd:'Strings swell',cont:'This window is the scene 1 window',assets:'House exterior (hero)',tr:'Cut inside on their paws crossing the threshold',p:'Cinematic crane-up reveal: a contemporary pavilion in a snowy pine clearing, honed pale limestone, vertical deep forest-green glazed ceramic fins, one large round window with a cross mullion glowing warm ivory and champagne, low lanterns along a snowy path; a Shih Tzu and a Pug seen from behind in the foreground looking up; blue hour.'},
+{n:8,d:5,c:'#4f9a7c',title:'A world within',vis:'Inside, damp paw prints fade on stone. Warm ivory walls, a tall living pine, white poppies in a vase, and a craftsperson\'s bench softly out of focus. Green boxes with orange ribbon appear only if approved.',move:'They sniff and look about; the Shih Tzu shakes off the snow',cam:'Low slow glide following them, 50 mm',light:'Warm interior, firelight flicker',emo:'Warmth, craft, imagination',sym:'Craftsmanship without showing product',snd:'Hush, hearth crackle',cont:'Packaging only once approved',assets:'House interior',tr:'Dissolve on firelight',p:'Low slow tracking shot inside a warm contemporary interior: ivory plaster walls, oak, stone floor with fading damp paw prints, a tall natural pine tree with restrained ivory and green ornaments, white poppies in a stone vase, a craftsperson\'s bench softly out of focus; a Shih Tzu and a Pug exploring; firelight.'},
+{n:9,d:6,c:'#5aa686',title:'Belonging',vis:'The dogs settle by the tree; the Shih Tzu rests her chin on the Pug\'s back. The signature butterfly lands on a poppy beside them, and its wings open once more.',move:'Breathing, a slow blink, his small exhale',cam:'Locked off, 50 mm, eye level. This is also the poster frame.',light:'Warm key from the fire, cool window fill behind',emo:'Belonging, quiet wonder',sym:'Two different beauties, together',snd:'Piano resolves',cont:'Bows, markings and the butterfly\'s marks',assets:'Both characters (rest pose)',tr:'The camera pulls out through the round window into the night',p:'Photorealistic still moment: a Shih Tzu resting her chin on a Pug\'s back beside a softly lit natural pine tree in a warm ivory room, both breathing gently, a small ivory butterfly with THYNE Orange (#FD8150) teardrop marks landing on a white poppy beside them, warm firelight key, cool blue window fill, eye-level 50mm.'},
+{n:10,d:7,c:'#10382E',title:'Etched by you',vis:'The camera pulls out through the window and rises above the clearing. The two different trails cross the snow and meet at the door. Dissolve to Forest Green, the official logo, and “Etched by you”. Hold for 4 seconds.',move:'Snow falls, the butterfly crosses the frame once',cam:'Pull-back and rise to a high aerial',light:'Night falling, the house glowing',emo:'Memory, signature',sym:'The trails as the etching; the logo',snd:'Final chord, wind',cont:'Exact logo file, no regeneration',assets:'Official vector logo',tr:'End',p:'High aerial pull-back above a snowy pine clearing at nightfall, a warm-lit contemporary pavilion, two distinct trails of dog paw prints, one looping and light and one straight and deep, crossing the snow and meeting at its door; gentle snowfall. (Logo composited afterwards from the official file, never generated.)'}
+];
+const tot=S.reduce((a,s)=>a+s.d,0);
+document.getElementById('tl').innerHTML=S.map(s=>`<span style="width:${s.d/tot*100}%;background:${s.c}">${s.n}</span>`).join('');
+let t=0;
+document.getElementById('scenes').innerHTML=S.map(s=>{const a=t;t+=s.d;return `<div class="scene"><div class="t">${s.n}<small>${a}–${t} s · ${s.d} s</small></div><div><h3>${s.title}</h3><p>${s.vis}</p><div class="meta"><div><b>Movement:</b> ${s.move}</div><div><b>Camera:</b> ${s.cam}</div><div><b>Light:</b> ${s.light}</div><div><b>Emotional aim:</b> ${s.emo}</div><div><b>Symbolism:</b> ${s.sym}</div><div><b>Sound:</b> ${s.snd}</div><div><b>Continuity:</b> ${s.cont}</div><div><b>Assets:</b> ${s.assets}</div><div><b>Transition:</b> ${s.tr}</div></div><details><summary>Generation prompt</summary><pre id="p${s.n}">${s.p}</pre><button class="cp" data-copy="p${s.n}">Copy prompt</button></details></div></div>`}).join('');
+document.addEventListener('click',e=>{const b=e.target.closest('button.cp');if(!b)return;const txt=document.getElementById(b.dataset.copy).textContent;navigator.clipboard.writeText(txt).then(()=>{b.textContent='Copied';setTimeout(()=>b.textContent=b.dataset.copy==='neg'?'Copy prompt rules':'Copy prompt',1500)}).catch(()=>{b.textContent='Select the text to copy'})});
+}
+</script>
+</body>
+</html>
