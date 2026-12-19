@@ -14,6 +14,6 @@ Open `index.html` in a browser to read it. Images are in `img/`.
 
 Brand decisions so far:
 
-- **Orange:** #FD8150, matching the logo
+- **Orange:** #FF3C00 (the logo file still uses about #FA8352 and needs recolouring)
 - **Forest Green:** #10382E
 - **Tagline:** "Etched by you", as set in the logo
